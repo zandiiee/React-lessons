@@ -1,0 +1,39 @@
+.search-container{
+    width:100vw;
+    height:60px;
+    background-color:pink;
+}
+
+.searchbar-container{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+
+.search-bar{
+    width:420px;
+    height:40px;
+    background-color: white;
+    border-radius: 30px;
+    display:flex;
+    align-items: center;
+}
+
+.search-input{
+    height:calc(100% - 20px);
+    flex:1;
+    border:none;
+    border-left: 1px solid gray;
+    border-right:1px solid gray;
+    color:black;
+    outline:none;
+    padding:10px;
+}
+
+.search-icon{
+    height:30px;
+    width:30px;
+    padding:0 10px;
+    cursor: pointer;
+    color: darkgray;
+}

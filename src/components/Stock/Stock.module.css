@@ -1,0 +1,24 @@
+.item-card{
+    border-radius: 8px;
+    background-color: white;
+    padding:12px;
+    width:200px;
+    display:flex;
+    flex-direction: column;
+    color:black;
+}
+
+.item-image{
+    width:140px;
+    height:150px;
+    border-radius: 4px;
+}
+
+#item-container{
+    max-width:calc(100% - 40px);
+    padding:20px;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(224px, 1fr));
+    column-gap:10px;
+    row-gap:10px;
+}

@@ -15,6 +15,8 @@ export const Navbar = () => {
             <a href='/#' className={styles.link}>Home</a>
             <a href='/#' className={styles.link}>Contact Us</a>
             <a href='/#' className={styles.link}>About Us</a>
+            <span className={styles.link} >Login</span>
+            <span className={styles.link} >Register</span>
             <div className={styles['profile-icon']}>
                 <Text variant={'span'} style={{color:'black'}}>U</Text>
             </div>
